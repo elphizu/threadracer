@@ -18,7 +18,7 @@ pip install threadracer
 If you want to contribute or build from source:
 
 ```bash
-git clone https://github.com/GivenBY/threadracer.git
+git clone https://github.com/elphizu/threadracer.git
 cd threadracer
 uv sync
 ```
